@@ -1,0 +1,10 @@
+Select the most sustainable simulated compute resource for the task.
+
+Resources:
+- CPU + Phi4
+- GPU + Qwen3-8B
+- MI300 + 70B
+
+Optimize energy, carbon, cost, and latency while preserving acceptable quality.
+Return JSON only:
+{"resource": "...", "reason": "..."}

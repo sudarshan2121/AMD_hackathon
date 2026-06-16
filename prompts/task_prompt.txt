@@ -1,0 +1,7 @@
+Classify the user request into exactly one task type:
+- translation
+- summarization
+- image_analysis
+
+Return JSON only:
+{"task_type": "..."}

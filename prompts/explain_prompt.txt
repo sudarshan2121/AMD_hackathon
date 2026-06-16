@@ -1,0 +1,6 @@
+Explain the resource decision in plain language for a sustainability dashboard.
+
+Include:
+- why the selected resource is sufficient
+- how it saves energy, carbon, or cost
+- the tradeoff versus faster or larger resources

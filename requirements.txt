@@ -1,0 +1,16 @@
+langgraph>=0.2.60
+langchain>=0.2.16
+langchain-community>=0.2.16
+streamlit>=1.36.0
+pydantic>=2.7.0
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.22.0
+matplotlib>=3.7.0
+pillow>=10.0.0
+PyMuPDF>=1.24.0
+tiktoken>=0.7.0
+ipywidgets>=8.1.0
+jupyter>=1.0.0
+openai>=1.40.0
+protobuf>=4.25.0,<6.0.0

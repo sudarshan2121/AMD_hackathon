@@ -1,0 +1,4 @@
+resource,model,energy,cost,latency_seconds,carbon_units,description
+CPU + Phi4,Phi4,10,1,2.0,10,Efficient CPU route for simple and moderate workloads
+GPU + Qwen3-8B,Qwen3-8B,40,5,1.0,40,Standard GPU route for balanced quality and speed
+MI300 + 70B,Large 70B,100,10,0.7,100,High-end accelerator route for complex workloads
